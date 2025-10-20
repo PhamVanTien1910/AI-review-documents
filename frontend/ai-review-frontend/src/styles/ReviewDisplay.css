@@ -1,0 +1,84 @@
+.review-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.review-header h2 {
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.version-badge {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.review-meta {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.review-meta p {
+  margin-bottom: 8px;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.review-meta p:last-child {
+  margin-bottom: 0;
+}
+
+.review-content {
+  color: #333;
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+.review-content h1,
+.review-content h2,
+.review-content h3 {
+  color: #667eea;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.review-content ul,
+.review-content ol {
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+.review-content li {
+  margin-bottom: 5px;
+}
+
+.review-content code {
+  background: #f0f0f0;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+}
+
+.review-content blockquote {
+  border-left: 4px solid #667eea;
+  padding-left: 15px;
+  margin-left: 0;
+  color: #666;
+}
